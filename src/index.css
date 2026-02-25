@@ -1,0 +1,125 @@
+/* Center the whole app */
+.app-container {
+  min-height: 100vh;
+  background-color: #f7e4f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 150px;
+  font-family: Arial, sans-serif;
+}
+
+/* Main card */
+.todo-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 500px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.todo-card:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  text-align: center;
+  color:#91445d
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input box */
+.todo-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  border-color: #91445d;
+  font-size: 14px;
+}
+
+/* Add button */
+.add-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #91445d;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.add-btn:hover {
+  background-color: #3b9edb;
+}
+
+/* Todo list */
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+/* Each todo item */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* Todo text */
+.todo-text {
+  font-size: 16px;
+}
+
+/* Completed style */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Button group */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Complete button */
+.complete-btn {
+  background-color: #22c55e;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.complete-btn:hover {
+  background-color: #16a34a;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #ef4444;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}
